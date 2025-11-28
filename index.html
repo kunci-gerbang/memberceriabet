@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Klasemen Turnover Ceriabet</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/webp" href="https://rank.ceriabet-klasemen.com/assets/favicon.webp" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="member.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header class="member-header">
+      <div class="logo-block">
+        <img
+          src="https://api2-crb.imgnxb.com/images/POd13iqh6aE/logo_96c00afb-2339-4071-aabc-5685e6905423_1764219850663.gif"
+          alt="Ceriabet"
+        />
+      </div>
+      <div class="header-text">
+        <h1>Klasemen Lomba Turnover</h1>
+        <p>Update realtime dari panel admin Ceriabet. Hanya menampilkan peserta berstatus <strong>AKTIF</strong>.</p>
+      </div>
+    </header>
+
+    <main class="member-main">
+      <section class="hero-card">
+        <h2>Event Bulanan Turnover</h2>
+        <p id="event-title">-</p>
+        <p id="event-period" class="muted">-</p>
+        <p id="event-description" class="small"></p>
+      </section>
+
+      <section class="table-section">
+        <div class="table-top-row">
+          <div>
+            <h2>Klasemen Peserta</h2>
+            <p class="muted small">
+              Brand: <strong>CERIABET</strong> · Kolom: Posisi, User ID, Winloss, Turnover, Keterangan, Status.
+            </p>
+          </div>
+          <div class="pill pill-secondary" id="last-updated">Memuat data...</div>
+        </div>
+
+        <div class="card table-card">
+          <div class="table-wrapper">
+            <table id="member-table">
+              <thead>
+                <tr>
+                  <th>Pos</th>
+                  <th>User ID</th>
+                  <th>Winloss</th>
+                  <th>Turnover</th>
+                  <th>Keterangan</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- filled by JS -->
+              </tbody>
+            </table>
+          </div>
+          <div class="table-footer">
+            <span id="member-count">Total peserta aktif: 0</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      Data diambil langsung dari Firebase Firestore. Jika ada perbedaan, yang berlaku adalah data di server Ceriabet.
+    </footer>
+  </div>
+</body>
+</html>
